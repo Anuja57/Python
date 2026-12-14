@@ -1,0 +1,28 @@
+# Soltuion 1
+class Solution(object):
+    def isPalindrome(self, x):
+        if x == 0:
+            return True
+        if x < 0 or x % 10 == 0:
+            return False
+        num = x
+        reversed = 0
+        while num:
+            digit = num % 10
+            reversed = (reversed * 10)+digit
+            num = num // 10
+        if reversed == x:
+            return True
+        return False
+
+
+
+        
+        
+
+
+        
+
+
+
+        
